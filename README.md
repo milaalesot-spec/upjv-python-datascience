@@ -16,7 +16,10 @@ Python & Data Science réalisés sur Google Colab.
 | [TD1](td01_enonce.ipynb) | Introduction à Git | :white_check_mark: |
 | [TD2](td02_enonce.ipynb) | Introduction à GitHub | :white_check_mark: |
 | [TD3](td03_enonce.ipynb) | Les bases de Python | :white_check_mark: |
-
+| [TD4](td04_enonce-2.ipynb) | Sujet du TD4 | :white_check_mark: |
+| [TD5](td05_enonce.ipynb) | Sujet du TD5 | :white_check_mark: |
+| [TD6](td06_enonce.ipynb) | Sujet du TD6 | :white_check_mark: |
+| [TD7](td07_enonce.ipynb) | Sujet du TD7 | :white_check_mark: |
 ## Crédits
 
 Cours de M. Guéry — Faculté d'Économie, UPJV
