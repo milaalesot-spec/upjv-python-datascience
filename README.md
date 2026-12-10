@@ -9,7 +9,7 @@
 Ce dépôt contient mes travaux dirigés du cours
 Python & Data Science réalisés sur Google Colab.
 
-## Travaux dirigés
+## Travaux dirigés 
 
 | TD | Sujet | Statut |
 |----|-------|--------|
